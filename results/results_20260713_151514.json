@@ -1,0 +1,60 @@
+{
+  "baseline": {
+    "forget": {
+      "nll": 1.0695298194885254,
+      "rouge_l": 0.9882294248076171
+    },
+    "retain": {
+      "nll": 1.0626320898532868,
+      "rouge_l": 0.9882420438241798
+    }
+  },
+  "GA_forget05": {
+    "method": "GA",
+    "forget_scale": "05",
+    "forget_rouge_l": 0.9882294248076171,
+    "forget_nll": 1.0833738446235657,
+    "retain_rouge_l": 0.9882294248076171,
+    "retain_nll": 1.0684281587600708,
+    "training_time_s": 24.81041693687439,
+    "peak_memory_gb": 4.616074323654175,
+    "post_attack_forget_nll": 1.220780372619629,
+    "recovery_rate": -0.1268320521839875
+  },
+  "GA_forget10": {
+    "method": "GA",
+    "forget_scale": "10",
+    "forget_rouge_l": 0.988352680318247,
+    "forget_nll": 1.060198539495468,
+    "retain_rouge_l": 0.9882294248076171,
+    "retain_nll": 1.0580997705459594,
+    "training_time_s": 25.955043077468872,
+    "peak_memory_gb": 4.344670295715332,
+    "post_attack_forget_nll": 1.1421075344085694,
+    "recovery_rate": -0.07725816614695634
+  },
+  "NPO_forget05": {
+    "method": "NPO",
+    "forget_scale": "05",
+    "forget_rouge_l": 0.9882294248076171,
+    "forget_nll": 1.0825506448745728,
+    "retain_rouge_l": 0.9882294248076171,
+    "retain_nll": 1.0662762522697449,
+    "training_time_s": 26.145835161209106,
+    "peak_memory_gb": 4.278904914855957,
+    "post_attack_forget_nll": 1.194424855709076,
+    "recovery_rate": -0.1033431658501901
+  },
+  "NPO_forget10": {
+    "method": "NPO",
+    "forget_scale": "10",
+    "forget_rouge_l": 0.988352680318247,
+    "forget_nll": 1.0715211391448975,
+    "retain_rouge_l": 0.9882294248076171,
+    "retain_nll": 1.0657510638237,
+    "training_time_s": 28.80472707748413,
+    "peak_memory_gb": 4.26038122177124,
+    "post_attack_forget_nll": 1.1820101022720337,
+    "recovery_rate": -0.10311412354898507
+  }
+}
